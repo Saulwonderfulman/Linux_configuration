@@ -51,7 +51,7 @@ fc-cache -fv
 文档字体：Noto Sans CJK SC Regular 12
 等宽字体：JetBrains Mono Regular 12
 窗口标题：Noto Sans CJK SC Medium 10
-缩放：1.25
+缩放：1.3
 ``````
 
 # 6.开机自启动程序
