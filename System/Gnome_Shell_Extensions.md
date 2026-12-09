@@ -24,3 +24,6 @@ https://extensions.gnome.org/extension/2236/night-theme-switcher/
 
 ## Coverflow Alt-Tab
 https://extensions.gnome.org/extension/97/coverflow-alt-tab/
+
+## Chinese Calendar
+https://extensions.gnome.org/extension/9586/chinese-calendar/
