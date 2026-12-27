@@ -15,6 +15,25 @@ http://IP地址:2283
 
 3. 系统管理-设置-存储模板-启用存储模板，修改为{{y}}/{{MM}}/{{filename}}
 
+# immich升级维护
+
+## 小版本升级
+拉取镜像并重启
+
+docker compose pull
+
+docker compose up -d
+
+## 大版本升级
+编辑 .env，修改 IMMICH_VERSION=v3
+
+拉取镜像并重启
+
+docker compose pull
+
+docker compose up -d
+
+
 
 
 
